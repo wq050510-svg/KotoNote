@@ -1,0 +1,41 @@
+package com.kotonote.app.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light (Washi) palette
+val WashiBackground = Color(4294637812L)
+val WashiSurface = Color(4294637812L)
+val WashiCard = Color(4294967295L)
+val WashiSurfaceVariant = Color(4294045158L)
+val WashiSurfaceHigh = Color(4293584090L)
+val WashiOutline = Color(4292465351L)
+val WashiOutlineVariant = Color(4293386711L)
+val SumiInk = Color(4280032025L)
+val SumiInkMuted = Color(4284702295L)
+val IndigoInk = Color(4281025111L)
+val OnIndigoInk = Color(4294967295L)
+val IndigoInkContainer = Color(4292667120L)
+val OnIndigoInkContainer = Color(4279642168L)
+val VermilionAccent = Color(4290263850L)
+val OnVermilionAccent = Color(4294967295L)
+val VermilionContainer = Color(4294567136L)
+val OnVermilionContainer = Color(4284093965L)
+
+// Dark (Sumi) palette
+val SumiBackground = Color(4279505939L)
+val SumiSurface = Color(4279505939L)
+val SumiCard = Color(4280163611L)
+val SumiSurfaceVariant = Color(4280755490L)
+val SumiSurfaceHigh = Color(4281347626L)
+val SumiOutline = Color(4282860606L)
+val SumiOutlineVariant = Color(4281413162L)
+val WashiInkLight = Color(4293848036L)
+val WashiInkMuted = Color(4289241752L)
+val IndigoMoonlight = Color(4288067801L)
+val OnIndigoMoonlight = Color(4279116597L)
+val IndigoMoonlightContainer = Color(4280366666L)
+val OnIndigoMoonlightContainer = Color(4292339445L)
+val VermilionWarm = Color(4293097576L)
+val OnVermilionWarm = Color(4282847755L)
+val VermilionWarmContainer = Color(4283507484L)
+val OnVermilionWarmContainer = Color(4294957780L)
